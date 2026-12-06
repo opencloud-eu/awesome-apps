@@ -59,6 +59,7 @@ Reach out to us if you need any help. And don't forget to add your apps and exte
 - [SimpleDMS integration](https://github.com/simpledms/opencloud-integration) - Send files from OpenCloud directly to [SimpleDMS](https://simpledms.eu).
 - [Folder Icons](https://github.com/JulesMellot/opencloud-folder-icons) - Customize the icon of each folder from the context menu: icon catalog with search, colors or your own PNG/ICO image. Optionally replaces the built-in Grid / List views to show the icons there.
 - [Unzip](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-unzip) - Unzip .zip files directly into the current folder.
+- [Archive](https://github.com/e-onux/opencloud-archive) - Ever wished you could open a ZIP file in OpenCloud just like a folder? Browse archives, preview files (including office documents via Collabora), and extract only what you need. An optional companion service adds more archive formats, support for large archives, and virus scanning.
 - [Duplicate Files](https://github.com/markussbk/oc-duplicates) - Fast duplicate file finder for OpenCloud using server-side precomputed checksums.
 
 ### File Sidebar Panels
