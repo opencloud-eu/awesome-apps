@@ -1693,6 +1693,28 @@
           "url": "https://simpledms.eu"
         }
       ]
+    },
+    {
+      "id": "com.github.markussbk.oc-duplicates",
+      "name": "Duplicate Files",
+      "subtitle": "Find and remove duplicate files",
+      "description": "Fast duplicate file finder for OpenCloud using server-side precomputed checksums",
+      "license": "Apache-2.0",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minOpenCloud": "6.0.0",
+          "url": "https://github.com/markussbk/oc-duplicates/releases/download/v1.0.0/oc-duplicates.zip"
+        }
+      ],
+      "authors": [{ "name": "Markuss Bukoveckis", "url": "https://github.com/markussbk" }],
+      "tags": ["file-management", "file-action"],
+      "coverImage": {
+        "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/markussbk/oc-duplicates/cover.png"
+      },
+      "resources": [
+        { "url": "https://github.com/markussbk/oc-duplicates", "label": "Source code", "icon": "github" }
+      ]
     }
   ]
 }
