@@ -1716,6 +1716,70 @@
       "resources": [
         { "url": "https://github.com/markussbk/oc-duplicates", "label": "Source code", "icon": "github" }
       ]
+    },
+    {
+      "id": "com.github.phillip9933.opencloud-office-home.office-home",
+      "name": "Office Home",
+      "subtitle": "Find and create office files in OpenCloud.",
+      "description": "Open Docs, Sheets, Slides and Draw from one Office menu entry. Browse indexed files, return to recently opened files, filter by favorites or tags, and create a blank file or a copy of a template. OpenCloud controls file access. Your configured editor handles editing and saving. To create or edit files, configure an OpenCloud office integration and enable the formats you need. Draw uses ODG files. Office Home needs no separate service.",
+      "license": "AGPL-3.0-only",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "minOpenCloud": "9.2.0",
+          "url": "https://github.com/phillip9933/opencloud-office-home/releases/download/v1.0.0/office-home-1.0.0.zip",
+          "filename": "office-home-1.0.0.zip",
+          "releaseDate": "2026-12-02"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Phil Rogers",
+          "url": "https://github.com/phillip9933/opencloud-office-home"
+        }
+      ],
+      "tags": [
+        "office",
+        "documents",
+        "spreadsheets",
+        "presentations",
+        "drawings",
+        "productivity"
+      ],
+      "coverImage": {
+        "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/phillip9933/opencloud-office-home/cover.jpg",
+        "caption": "Docs templates and All files in the Office Home 1.0 preview with sample data"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/phillip9933/opencloud-office-home/screenshots/1.jpg",
+          "caption": "Sheets templates and spreadsheets in the Office Home 1.0 preview with sample data"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/phillip9933/opencloud-office-home/screenshots/2.jpg",
+          "caption": "Draw templates and drawings in the Office Home 1.0 preview with sample data"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Source code",
+          "icon": "code",
+          "url": "https://github.com/phillip9933/opencloud-office-home"
+        },
+        {
+          "label": "Installation",
+          "icon": "book-open",
+          "url": "https://github.com/phillip9933/opencloud-office-home/blob/v1.0.0/docs/installation.md"
+        },
+        {
+          "label": "Compatibility",
+          "url": "https://github.com/phillip9933/opencloud-office-home/blob/v1.0.0/docs/compatibility.md"
+        },
+        {
+          "label": "Checksums",
+          "url": "https://github.com/phillip9933/opencloud-office-home/releases/download/v1.0.0/SHA256SUMS"
+        }
+      ]
     }
   ]
 }
