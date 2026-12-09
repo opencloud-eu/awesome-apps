@@ -6,6 +6,7 @@
       "subtitle": "Calendar, contacts and tasks for OpenCloud, backed by CalDAV/CardDAV.",
       "description": "Adds Calendar, Contacts and Tasks to the OpenCloud web UI. The browser talks CalDAV/CardDAV directly to the Radicale server that opencloud-compose ships (same origin, the user's OpenCloud session), so there is no extra server component or database. Day, week, month and agenda views with recurring events and reminders; contacts with vCard import/export and CSV (Google, Outlook); tasks with due dates and priorities; import and export from the Files app, backup and restore, admin defaults and locks. Requires Radicale to be enabled in opencloud-compose; see the [installation guide](https://github.com/r1cht4/opencloud-planner/blob/main/docs/INSTALL.md).",
       "license": "Apache-2.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.0.1",
@@ -75,6 +76,7 @@
       "subtitle": "Read CBZ, CBR and CB7 comic books right in OpenCloud.",
       "description": "Opens .cbz, .cbr, .cb7 and .c7z comics from the file list in a reader made for them: one or two pages at a time, double-page spreads across the width, fit modes and rotation, a page strip for jumping anywhere, and your place remembered. Password-protected comics in every format are unlocked in the browser tab; the password is never sent to the server. CBR, CB7 and C7Z (and CBZ in bzip2, LZMA or PPMd) need `'wasm-unsafe-eval'` added to `script-src` in OpenCloud's content security policy; see the [installation notes](https://github.com/GaijinSystems/opencloud-comicreader#quick-start).",
       "license": "AGPL-3.0-or-later",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.2.4",
@@ -135,6 +137,7 @@
       "subtitle": "Internet radio player.",
       "description": "Listen to internet radio in OpenCloud. Station lists are ordinary `.m3u8` playlists in your own space. Stations can keep backup servers to fall back on, and track titles come from the stream or the station's host. You can search across lists, import playlists and, if your administrator enables it, browse an online station directory. Needs `media-src https:` in OpenCloud's content security policy, and `connect-src https:` for track titles; see the [installation notes](https://github.com/GaijinSystems/opencloud-radio/blob/main/INSTALL.md).",
       "license": "AGPL-3.0-or-later",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.2.3",
@@ -191,6 +194,7 @@
       "subtitle": "Play Commodore 64 SID music in OpenCloud.",
       "description": "Plays Commodore 64 SID and Compute's Gazette Sidplayer (`.mus`) music straight from the file list, emulated in the browser by libsidplayfp, with subsongs, HVSC song lengths and a spectrum view. Its own library browses and searches the High Voltage SID Collection, kept in your space and synced from an HVSC mirror, whole or tune by tune. Needs `'wasm-unsafe-eval'` in `script-src` of OpenCloud's content security policy, and for the library a `/hvsc-mirror/` route in your reverse proxy; see the [installation notes](https://github.com/GaijinSystems/opencloud-sidplayer/blob/main/INSTALL.md).",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.2.2",
@@ -247,6 +251,7 @@
       "subtitle": "Review and automatically file documents in OpenCloud.",
       "description": "PDF Inbox, local OCR, optional AI suggestions, fields, tags and review or automatic filing. Original files and permissions stay in OpenCloud. Requires the companion service: an administrator installs the matching Docker kit once per instance. The store ZIP alone installs only the frontend. The kit bundles Node, Poppler, Tesseract and OCR data; conversion is optional. Use an OpenCloud App Token for unattended work. Independent community beta, tested on OpenCloud 9.",
       "license": "AGPL-3.0-only",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "0.20.3",
@@ -324,6 +329,7 @@
       "subtitle": "Synchronize CardDAV contacts with XLSX, ODS and CSV files.",
       "description": "CardToFile synchronizes one CardDAV address book with a spreadsheet in an OpenCloud space. Create empty or contact-filled templates, choose the synchronization direction, review a dry run and configure a minute interval. Requires an administrator-installed companion PHP service and an authenticated CardDAV integration (for example Radicale); the web ZIP alone is insufficient. Automatic session synchronization runs while this view is open. The native web UI currently uses German. Synchronization can create, update and delete contacts and spreadsheet rows.",
       "license": "AGPL-3.0-or-later",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "0.2.0",
@@ -363,6 +369,7 @@
       "subtitle": "Read RSS and Atom feeds right inside OpenCloud.",
       "description": "News is a feed reader that lives in the OpenCloud app switcher: folders and subfolders, starred items, podcasts, full-text scraping, rules, saved searches and push notifications. It speaks the Nextcloud News API (v1.3), so the official Nextcloud News app for Android works against the same backend. The web extension only renders the UI; the API is served by the ocapps companion server (one installation also covers Notes and ocphotos).",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "0.2.0",
@@ -419,6 +426,7 @@
       "subtitle": "Distraction-free Markdown notes synced with your OpenCloud.",
       "description": "Notes brings a simple, fast notes app to the OpenCloud UI: create, edit and categorize Markdown notes, mark favorites and search across everything. It implements the Nextcloud Notes API (v1 and v1.4), so third-party clients like Iotas keep working against the same backend. The web extension only renders the UI; the API is served by the ocapps companion server (one installation also covers News and ocphotos).",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "0.1.6",
@@ -475,6 +483,7 @@
       "subtitle": "A Memories-style photo timeline for your OpenCloud files.",
       "description": "ocphotos turns the photo folders in your OpenCloud into a full photo experience: a justified date timeline, \"on this day\", albums, tags, places, a map and duplicate detection, with OpenCloud staying the source of truth for the files. The web extension only renders the UI; the index, EXIF parsing and thumbnails (including HEIC) are served by the ocapps companion server (one installation also covers News and Notes).",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.6.0",
@@ -535,6 +544,7 @@
       "name": "Draw.io",
       "subtitle": "View and edit draw.io diagram files (.drawio).",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.3.0",
@@ -630,6 +640,7 @@
       "subtitle": "Collaborative Excalidraw whiteboards (.excalidraw).",
       "description": "Sketch diagrams, mind maps and wireframes in hand-drawn style with Excalidraw, right inside OpenCloud. Create new whiteboards from the \"New\" menu, edit them together in real time with live cursors and selections, and have every change saved back to your OpenCloud. Users without write access get a read-only view. Real-time collaboration requires an OpenCloud Yjs server and WEB_OPTION_YJS_SERVER_URL to be configured.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "1.3.0",
@@ -706,6 +717,7 @@
       "subtitle": "Collaborative UML diagrams (.apollon).",
       "description": "Model class, activity, use case, component, deployment and other UML diagrams with the Apollon editor, right inside OpenCloud. Create a new diagram from the \"New\" menu and choose one of 13 diagram types. Edit together in real time with live cursors, selections and a presence bar, and have every change saved back to your OpenCloud. Users without write access get a read-only view. Real-time collaboration requires an OpenCloud Yjs server and WEB_OPTION_YJS_SERVER_URL to be configured.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "1.1.1",
@@ -775,6 +787,7 @@
       "name": "External Sites",
       "subtitle": "Add links to the app switcher (embedded or external).",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "2.2.0",
@@ -848,6 +861,11 @@
           "label": "GitHub",
           "icon": "github",
           "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-external-sites"
+        },
+        {
+          "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-external-sites#configuration",
+          "label": "Installation",
+          "icon": "book-open"
         }
       ]
     },
@@ -857,6 +875,7 @@
       "name": "JSON Viewer",
       "subtitle": "View JSON files (.json) with syntax highlighting and collapsible nodes.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.1.0",
@@ -922,6 +941,7 @@
       "name": "Progress Bars",
       "subtitle": "A collection of progress bars for users to choose from.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.1.0",
@@ -984,6 +1004,7 @@
       "name": "Unzip",
       "subtitle": "Unzip .zip files to the current folder, directly in your OpenCloud.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.2.3",
@@ -1091,6 +1112,7 @@
       },
       "description": "Download the `skeleton` package and extract it. Open it in your favorite IDE. Read the README.md to get started developing your own app. Everything is set up for you, just start building.",
       "license": "Apache-2.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.0.0",
@@ -1130,6 +1152,7 @@
       "name": "Maps",
       "subtitle": "Open .gpx files and view location data of geotagged images in the sidebar.",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "3.2.0",
@@ -1230,6 +1253,11 @@
           "label": "GitHub",
           "icon": "github",
           "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-maps"
+        },
+        {
+          "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-maps#csp-requirements",
+          "label": "Installation",
+          "icon": "book-open"
         }
       ]
     },
@@ -1239,6 +1267,7 @@
       "name": "Arcade",
       "subtitle": "Arcade lets you open and play gameboy, nes, snes and n64 ROMs in your browser.",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "3.1.0",
@@ -1304,6 +1333,11 @@
           "label": "GitHub",
           "icon": "github",
           "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-arcade"
+        },
+        {
+          "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-arcade#csp-requirements",
+          "label": "Installation",
+          "icon": "book-open"
         }
       ]
     },
@@ -1313,6 +1347,7 @@
       "name": "Calculator",
       "subtitle": "A calculator search provider for the global search.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.1.0",
@@ -1372,6 +1407,7 @@
       "name": "Pastebin",
       "subtitle": "A pastebin app to share text snippets with others.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "2.2.1",
@@ -1442,6 +1478,7 @@
       "name": "Presentation Viewer",
       "subtitle": "Extension to view markdown presentation slides with reveal.js library.",
       "license": "Apache-2.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "3.1.1",
@@ -1506,6 +1543,7 @@
       "name": "BPMN",
       "subtitle": "Extension for BPMN diagrams.",
       "license": "AGPL-3.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "1.1.2",
@@ -1562,6 +1600,7 @@
       "name": "OpenCloud Forms",
       "subtitle": "Create forms, collect responses and file uploads, and export results to spreadsheets.",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.2.0",
@@ -1613,6 +1652,7 @@
       "name": "Importer",
       "subtitle": "Import files from external clouds into your OpenCloud.",
       "license": "AGPL-3.0",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "2.0.2",
@@ -1661,6 +1701,11 @@
           "label": "GitHub",
           "icon": "github",
           "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-importer"
+        },
+        {
+          "url": "https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-importer#companion-setup",
+          "label": "Installation",
+          "icon": "book-open"
         }
       ]
     },
@@ -1670,6 +1715,7 @@
       "subtitle": "Send files from OpenCloud directly to SimpleDMS.",
       "description": "Export individual files from OpenCloud to SimpleDMS from the file context menu or file sidebar.",
       "license": "AGPL-3.0-only",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.0.0",
@@ -1715,6 +1761,11 @@
         {
           "label": "Website",
           "url": "https://simpledms.eu"
+        },
+        {
+          "url": "https://simpledms.eu/en/resources/technical-documentation/opencloud-integration",
+          "label": "Installation",
+          "icon": "book-open"
         }
       ]
     },
@@ -1724,6 +1775,7 @@
       "subtitle": "Find and remove duplicate files",
       "description": "Fast duplicate file finder for OpenCloud using server-side precomputed checksums",
       "license": "Apache-2.0",
+      "requiresSetup": false,
       "versions": [
         {
           "version": "1.0.0",
@@ -1747,6 +1799,7 @@
       "subtitle": "Find and create office files in OpenCloud.",
       "description": "Open Docs, Sheets, Slides and Draw from one Office menu entry. Browse indexed files, return to recently opened files, filter by favorites or tags, and create a blank file or a copy of a template. OpenCloud controls file access. Your configured editor handles editing and saving. To create or edit files, configure an OpenCloud office integration and enable the formats you need. Draw uses ODG files. Office Home needs no separate service.",
       "license": "AGPL-3.0-only",
+      "requiresSetup": true,
       "versions": [
         {
           "version": "1.0.0",
