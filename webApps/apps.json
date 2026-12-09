@@ -1899,7 +1899,11 @@
           "url": "https://github.com/e-onux/opencloud-archive#screenshots",
           "label": "Screenshots"
         }
-      ]
+      ],
+      "coverImage": {
+        "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/e-onux/opencloud-archive/cover.png",
+        "caption": "Archive for OpenCloud: browse archives, preview files, and extract selected entries."
+      }
     }
   ]
 }
