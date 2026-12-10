@@ -1857,6 +1857,53 @@
           "url": "https://github.com/phillip9933/opencloud-office-home/releases/download/v1.0.0/SHA256SUMS"
         }
       ]
+    },
+    {
+      "id": "com.github.e-onux.opencloud-archive",
+      "name": "Archive",
+      "subtitle": "Browse archives like folders, preview files, and extract only what you need.",
+      "description": "Opens archives as browsable pages in OpenCloud, with folder navigation, file previews and selective extraction. ZIP, TAR, TAR.GZ and GZ work in the browser without an additional service. An optional companion service adds more archive formats, support for large archives, virus scanning, and office document previews through Collabora. The companion service is installed and configured separately; it is not included in the web extension ZIP. See the installation instructions for setup.",
+      "license": "Apache-2.0",
+      "versions": [
+        {
+          "version": "0.7.1",
+          "releaseDate": "2026-12-09",
+          "minOpenCloud": "8.1.0",
+          "url": "https://github.com/e-onux/opencloud-archive/releases/download/v0.7.1/archive-0.7.1.zip"
+        }
+      ],
+      "authors": [
+        {
+          "name": "SidreLabs",
+          "url": "https://sidrelabs.com"
+        }
+      ],
+      "tags": [
+        "archive",
+        "viewer",
+        "file-action",
+        "extraction"
+      ],
+      "resources": [
+        {
+          "url": "https://github.com/e-onux/opencloud-archive",
+          "label": "GitHub",
+          "icon": "github"
+        },
+        {
+          "url": "https://github.com/e-onux/opencloud-archive#install",
+          "label": "Installation",
+          "icon": "book-open"
+        },
+        {
+          "url": "https://github.com/e-onux/opencloud-archive#screenshots",
+          "label": "Screenshots"
+        }
+      ],
+      "coverImage": {
+        "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/e-onux/opencloud-archive/cover.png",
+        "caption": "Archive for OpenCloud: browse archives, preview files, and extract selected entries."
+      }
     }
   ]
 }
