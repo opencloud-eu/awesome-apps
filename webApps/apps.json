@@ -1904,6 +1904,63 @@
         "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/e-onux/opencloud-archive/cover.png",
         "caption": "Archive for OpenCloud: browse archives, preview files, and extract selected entries."
       }
+    },
+    {
+      "id": "com.github.nikof7.opencloud-raw-viewer.raw-viewer",
+      "name": "RAW Viewer",
+      "subtitle": "View camera RAW photos (Sony ARW, Canon CR2/CR3, Nikon NEF, DNG and more) in OpenCloud.",
+      "description": "Opens camera RAW files from the file list instead of offering a download: Sony ARW, Canon CR2/CR3, Nikon NEF, Adobe DNG, Fujifilm RAF, Olympus ORF, Panasonic RW2 and the other RAW types OpenCloud knows. It shows the large preview the server renders, so the RAW file itself never travels to the browser, and you browse the folder with the arrows, the keyboard or a swipe, JPGs included. Needs OpenCloud to render previews of RAW files, for example with imagor and libraw; see the [requirements](https://github.com/nikof7/opencloud-raw-viewer#requirements).",
+      "license": "AGPL-3.0",
+      "requiresSetup": true,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "releaseDate": "2026-12-12",
+          "minOpenCloud": "9.0.0",
+          "url": "https://github.com/nikof7/opencloud-raw-viewer/releases/download/v1.0.0/raw-viewer-1.0.0.zip"
+        }
+      ],
+      "authors": [
+        {
+          "name": "nikof7",
+          "url": "https://github.com/nikof7"
+        }
+      ],
+      "tags": [
+        "viewer",
+        "photos",
+        "raw"
+      ],
+      "coverImage": {
+        "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/nikof7/opencloud-raw-viewer/cover.jpg",
+        "caption": "A Sony ARW opened in the viewer"
+      },
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/nikof7/opencloud-raw-viewer/screenshots/1.jpg",
+          "caption": "Portrait and landscape photos, at the size of the window"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/nikof7/opencloud-raw-viewer/screenshots/2.jpg",
+          "caption": "Browse the folder with the arrows, the keyboard or a swipe"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/opencloud-eu/awesome-apps/main/webApps/nikof7/opencloud-raw-viewer/screenshots/3.jpg",
+          "caption": "With RAW previews set up on the server, the file list shows thumbnails too"
+        }
+      ],
+      "resources": [
+        {
+          "label": "GitHub",
+          "icon": "github",
+          "url": "https://github.com/nikof7/opencloud-raw-viewer"
+        },
+        {
+          "label": "Requirements",
+          "icon": "book-open",
+          "url": "https://github.com/nikof7/opencloud-raw-viewer#requirements"
+        }
+      ]
     }
   ]
 }

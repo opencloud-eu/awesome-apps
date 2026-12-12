@@ -40,6 +40,7 @@ Reach out to us if you need any help. And don't forget to add your apps and exte
 - [OpenCloud Comic Reader](https://github.com/GaijinSystems/opencloud-comicreader) - Read CBZ, CBR and CB7 comics, password-protected ones included
 - [PDF Viewer](https://github.com/opencloud-eu/web/tree/main/packages/web-app-pdf-viewer) - Read PDFs utilizing native browser pdf rendering
 - [Preview](https://github.com/opencloud-eu/web/tree/main/packages/web-app-preview) - View images, watch videos and listen to audio files
+- [RAW Viewer](https://github.com/nikof7/opencloud-raw-viewer) - View camera RAW photos (Sony ARW, Canon CR2/CR3, Nikon NEF, DNG and more) with the preview the server renders
 - [Text Editor](https://github.com/opencloud-eu/web/tree/main/packages/web-app-text-editor) - Edit markdown and plain text file types using [MD Editor v3](https://github.com/imzbf/md-editor-v3)
 - [Maps](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-maps) - Open .gpx files and see location data of geotagged images in the sidebar
 - [Arcade](https://github.com/opencloud-eu/web-extensions/tree/main/packages/web-app-arcade) - Open and play .nes ROMs in your browser
